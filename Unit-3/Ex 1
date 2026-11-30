@@ -60,3 +60,4 @@ charArray[i], (void *)&charArray[i]);
 }
 
 return 0;
+}
