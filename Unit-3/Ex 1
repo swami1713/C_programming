@@ -19,4 +19,44 @@ scanf("%d", &intArray[i]);
 printf("\nEnter 3 float elements:\n"); for (i = 0; i < 3; i++)
 
 scanf("%f", &floatArray[i]);
+}printf("\nEnter 3 character elements:\n");
+
+for \ i = 0; i < 3 ;i*+\
+
+1
+
+scanf("%c", &charArray[i]);
+
+printf("\ninteger Array:\n"); for \ i = 0; i < 3 ;i++\
+
+<
+
 }
+
+printf("Value=%d, Address = %p\n",
+
+intArray[i], (void *)&intArray[i])
+
+printf("\nFloat Array:\n");
+
+for ( i = 0 ; i < 3 i++)
+
+1
+
+}
+
+printf("Value = %.2f, Address = %p\n", floatArray[i], (void *)&floatArray[i]);
+
+printf("\nCharacter Array:\n"); for (i =0; i < 3 ;j++1 i + 1
+
+{
+
+}
+
+printf("Value = %c, Address = %p\n",
+
+charArray[i], (void *)&charArray[i]);
+
+}
+
+return 0;
