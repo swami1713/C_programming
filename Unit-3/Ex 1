@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main()
+
+{
+
+int intArray[3];
+
+float floatArray[3];
+
+char charArray[3]; int i;
+
+printf("Enter 3 integer elements:\n"); for (i=0; i<3; i++)
+
+scanf("%d", &intArray[i]);
+
+}
+
+printf("\nEnter 3 float elements:\n"); for (i = 0; i < 3; i++)
+
+scanf("%f", &floatArray[i]);
+}
